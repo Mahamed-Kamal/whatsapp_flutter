@@ -22,14 +22,20 @@ production-quality UIs**.
 
 ## 📸 Demo
 
-### Chat Tap Screen
-![chat_tap_screen_dark.jpg](assets/images/chat_tap_screen_dark.jpg)
-![chat_tap_screen_light.jpg](assets/images/chat_tap_screen_light.jpg)
+### Chats Tab
+<p>
+  <img src="assets/images/chat_tab_dark.jpg" alt="chat_tab_dark" width="250"/>
+  <img src="assets/images/chat_tab_light.jpg" alt="chat_tab_light" width="250"/>
+</p>
 
-### Chat Massage Screen
-![chat_screen_dark.jpg](assets/images/chat_screen_dark.jpg)
-![chat_screen_light.jpg](assets/images/chat_screen_light.jpg)
+### Chat Screen
+<p>
+  <img src="assets/images/chat_screen_dark.jpg" alt="chat_screen_dark" width="250"/>
+  <img src="assets/images/chat_screen_light.jpg" alt="chat_screen_light" width="250"/>
+</p>
 
-### Updates Tap  Screen
-![updates_screen_dark.jpg](assets/images/updates_screen_dark.jpg)
-![updates_screen_light.jpg](assets/images/updates_screen_light.jpg)
+### Updates Tab
+<p>
+  <img src="assets/images/updates_tab_dark.jpg" alt="updates_tab_dark" width="250"/>
+  <img src="assets/images/updates_tab_light.jpg" alt="updates_tab_light" width="250"/>
+</p>
