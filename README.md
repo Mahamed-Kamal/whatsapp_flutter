@@ -24,8 +24,8 @@ production-quality UIs**.
 
 ### Chats Tab
 <p>
-  <img src="assets/images/chat_tab_dark.jpg" alt="chat_tab_dark" width="250"/>
-  <img src="assets/images/chat_tab_light.jpg" alt="chat_tab_light" width="250"/>
+  <img src="assets/images/chat_tap_screen_dark.jpg" alt="chat_tap_screen_dark" width="250"/>
+  <img src="assets/images/chat_tap_screen_light.jpg" alt="chat_tap_screen_light" width="250"/>
 </p>
 
 ### Chat Screen
@@ -36,6 +36,6 @@ production-quality UIs**.
 
 ### Updates Tab
 <p>
-  <img src="assets/images/updates_tab_dark.jpg" alt="updates_tab_dark" width="250"/>
-  <img src="assets/images/updates_tab_light.jpg" alt="updates_tab_light" width="250"/>
+  <img src="assets/images/updates_screen_dark.jpg" alt="updates_screen_dark" width="250"/>
+  <img src="assets/images/updates_screen_light.jpg" alt="updates_screen_light" width="250"/>
 </p>
